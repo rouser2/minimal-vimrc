@@ -1,0 +1,18 @@
+# Declarative defaults for the minimal Vim setup.
+[vim]
+number = true
+relativenumber = false
+shiftwidth = 4
+tabstop = 4
+softtabstop = 4
+expandtab = true
+autoindent = true
+smartindent = true
+filetype_indent = true
+syntax = true
+scrolloff = 5
+history = 500
+
+[install]
+target = "~/.vimrc"
+backup_dir = "~/.vim-backups"
