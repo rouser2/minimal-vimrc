@@ -39,6 +39,7 @@ trap 'rm -rf "$tmp_dir"' EXIT
 
 VIMRC_TARGET="$tmp_dir/.vimrc" VIMRC_BACKUP_DIR="$tmp_dir/backups" "$installer" --dry-run >/dev/null
 [[ ! -e "$tmp_dir/.vimrc" ]] || fail 'dry run wrote target'
+[[ ! -e "$tmp_dir/backups" ]] || fail 'dry run created backup directory'
 
 VIMRC_TARGET="$tmp_dir/.vimrc" VIMRC_BACKUP_DIR="$tmp_dir/backups" "$installer" >/dev/null
 cmp -s "$vimrc" "$tmp_dir/.vimrc" || fail 'installed vimrc mismatch'
